@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.8.html",
-  "sha256": "0d89803be95e7fcbdeabf50a3d34afa492814291c53ca3d381e39b598b4334a5",
-  "signature": "qXel491JPYo2ioswHdhFhcT2qlvoXSLdPToHUoQ8t3s-PKXmodavbYZeRsOcdbJL0-kesYL93lmw1x151pw80Q",
-  "notes": "Papan kolom status (Dikerjakan satu tahap: badge Sparepart ready stok / Order sparepart) + popup per tahap + garansi jelas ruang lingkupnya (tarif kasus bisa sekalian isi garansi) + nota bawaan Nota Pembayaran.",
+  "version": "1.0.9",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.9.html",
+  "sha256": "871c68739fa94e09713a7643a571b2a3da4c7d02b5eb9179bc2e14b586b7f8e2",
+  "signature": "bZOHxOEiuVWj6AeBgn7iJfTkaB3OACn6l3I2G8P6pCtblp6VIcGnblx15fZstoS58lIhDjRaqzY7IoPnhg-RKw",
+  "notes": "Kalimat motto di WA laporan + alur Tandai Gagal Diperbaiki (jasa Rp0, nota/WA keterangan gagal, DP kembali) + garansi diputuskan saat pengambilan (nota fisik tanpa nomor WA, nota WA bernomor) + papan ringkas semua kolom muat layar + mode Daftar berkelompok tahap.",
   "minNativeVersion": "1.0.3"
 }
