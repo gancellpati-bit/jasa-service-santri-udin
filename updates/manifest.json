@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.10.html",
-  "sha256": "44a309463e9774e67cc9deb44c1d0986eddcdb2ecb0ade33a833981988de6298",
-  "signature": "tfCXqJiwv4RH_kZnYsWgZf6Qtp07fk7XKhU9cPV5xXla9csXaDpiuzLJKtqzS3YfOKK932O4TKlO782kW-PnQA",
-  "notes": "Status Batal diganti Cancel, belum diambil & Cancel, sudah diambil; unit cancel tidak ada sisa tagihan; judul kolom Menunggu persetujuan tidak terpotong.",
+  "version": "1.0.11",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.11.html",
+  "sha256": "5496c111f31a16129e6f2685d55efbca7504f13406b300aa4a18fc3e32f4effd",
+  "signature": "inp2BAhNOu5LFHc47kytjzNfCgMGGGsXMxzOXQAsY5otR7BYqm_aRQ9tFSIjiHc68mgQtUQdzKABRiHIAP0Rhw",
+  "notes": "Baris rincian gabungan pelanggan mengikuti total yang ditampilkan (WA laporan & nota tidak lagi beda angka); perkiraan modal indent terhitung di rincian internal + peringatan bila masih ada selisih belum tercatat.",
   "minNativeVersion": "1.0.3"
 }
