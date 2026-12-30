@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.11.html",
-  "sha256": "5496c111f31a16129e6f2685d55efbca7504f13406b300aa4a18fc3e32f4effd",
-  "signature": "inp2BAhNOu5LFHc47kytjzNfCgMGGGsXMxzOXQAsY5otR7BYqm_aRQ9tFSIjiHc68mgQtUQdzKABRiHIAP0Rhw",
-  "notes": "Baris rincian gabungan pelanggan mengikuti total yang ditampilkan (WA laporan & nota tidak lagi beda angka); perkiraan modal indent terhitung di rincian internal + peringatan bila masih ada selisih belum tercatat.",
+  "version": "1.0.12",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.12.html",
+  "sha256": "c6e769ed75c32e2abb58ef27299134b2df2d9b61e746f0a5f354f726c0afd012",
+  "signature": "XkHAWDWHEn5FmBeTTJX7LTn0awrhWaYxNOOi2-KQ3WVuPjPEpu_rK1vpoQBfQT-2Ki76-qpkWfPJynHo_fbzjA",
+  "notes": "Mode sederhana: satu total sementara modal sparepart + indent + jasa paten di Laporan, WA, dan Rincian Biaya; chip kasus bisa dipilih lebih dari satu dan jasanya menjumlah; estimasi awal dan nominal manual masuk lipatan Lainnya.",
   "minNativeVersion": "1.0.3"
 }
