@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.6.html",
-  "sha256": "58bc80e711729a4518f68b28c16ac4a2e251253221fa352816585786140912c9",
-  "signature": "66j67pRzIr7U2kZybxZ1UfmSbZwd9bvOE2nGo4P8D6ibOm8-5ikHeQhhZqLToGPH_Q4z8wvw1AyJzYsYCuZM8A",
-  "notes": "Kolom Biaya jasa pindah ke Laporan Pemeriksaan: saat unit masuk cukup estimasi total awal + DP, biaya jasa diisi setelah unit dicek menyatu dengan rincian biaya — total, biaya dimintakan persetujuan, dan pratinjau WA langsung terhitung. Biaya jasa juga bisa diubah dari Rincian Biaya & Pembayaran. Data dan angka lama tidak berubah.",
+  "version": "1.0.7",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.7.html",
+  "sha256": "9c8bc5bf5682224ed60a74b06b0fed5f649320fe3b7aa938f424cf5f0b71c37e",
+  "signature": "eV5XRXewmX7xM6OkME_99J8kaLTQDy1wWMhYf3_XRX4Hm2HFUkH7IZyHJ0LOXnLQYu89hQxLKK3FLejr1cTQoA",
+  "notes": "Tarif jasa paten per kasus (Atur → Daftar Tarif Jasa, ketuk kasus di Laporan Pemeriksaan; total = modal sparepart + jasa paten, nota/WA satu baris gabungan) + pengingat backup mingguan + pembayaran QRIS/transfer di nota dan WhatsApp.",
   "minNativeVersion": "1.0.3"
 }
