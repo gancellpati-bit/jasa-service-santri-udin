@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.4.html",
-  "sha256": "77070c83e55485a1f7c66fd028f4670d9d9cba757f3f1499b60f5703e756e8f1",
-  "signature": "LExpopjg0sc3gHbg1NhvNSReYHM89rLeramOKtmcO7ocUep-A8ckAFLiWiVYGjBvCktdzOpSjCoFjIhtqe1KOQ",
-  "notes": "Laporan pemeriksaan & minta persetujuan via WA (isi sekali, pratinjau langsung) + status otomatis mengikuti tindakan (Dicek/Menunggu persetujuan/Dikerjakan) + pesan pelanggan soal biaya saat unit masuk (kabari dulu / langsung kerjakan / kabari jika di atas batas) yang menentukan tombol yang disarankan.",
+  "version": "1.0.5",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.5.html",
+  "sha256": "a70343ce104be366714875d3a95696de5376f662f0cb8ae8206dab4323721cf3",
+  "signature": "CrSJZHi-6C16VRzWewjNPPCbUgspR_1ceJqS9WCkzOeDwavNxt6oTh57pF6xnu5bbApe39nGGe0Irqx2axhxbg",
+  "notes": "Format pesan WhatsApp dirapikan jadi laporan mudah dibaca (judul tebal, data per baris) + rincian biaya harga jual di laporan persetujuan & unit selesai + estimasi selesai pilihan ketuk + garansi/alamat/Maps hanya tampil bila ada + status otomatis Dikerjakan saat sparepart terpasang + daftar Perlu Ditindaklanjuti di Beranda + tombol kirim foto kondisi unit. Template yang sudah diubah sendiri tidak ditimpa.",
   "minNativeVersion": "1.0.3"
 }
