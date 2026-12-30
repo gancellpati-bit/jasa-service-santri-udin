@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.3.html",
-  "sha256": "14441555ac74e9eafa32333b314419ff0796c22c09c1e2efad6ad04cae21bc29",
-  "signature": "XdzQvVlSw5h4s0t5I_qv1NQU_hPNguuMS7u16cxV2uk9RNqqALHoxnuXPdWMmN6rIKrwY8iE5_mkonXwsxvVHQ",
-  "notes": "Pembaruan satu ketuk aktif: versi berikutnya bisa dipasang dari dalam aplikasi tanpa instal ulang.",
+  "version": "1.0.4",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.4.html",
+  "sha256": "77070c83e55485a1f7c66fd028f4670d9d9cba757f3f1499b60f5703e756e8f1",
+  "signature": "LExpopjg0sc3gHbg1NhvNSReYHM89rLeramOKtmcO7ocUep-A8ckAFLiWiVYGjBvCktdzOpSjCoFjIhtqe1KOQ",
+  "notes": "Laporan pemeriksaan & minta persetujuan via WA (isi sekali, pratinjau langsung) + status otomatis mengikuti tindakan (Dicek/Menunggu persetujuan/Dikerjakan) + pesan pelanggan soal biaya saat unit masuk (kabari dulu / langsung kerjakan / kabari jika di atas batas) yang menentukan tombol yang disarankan.",
   "minNativeVersion": "1.0.3"
 }
