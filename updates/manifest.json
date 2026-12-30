@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.5.html",
-  "sha256": "a70343ce104be366714875d3a95696de5376f662f0cb8ae8206dab4323721cf3",
-  "signature": "CrSJZHi-6C16VRzWewjNPPCbUgspR_1ceJqS9WCkzOeDwavNxt6oTh57pF6xnu5bbApe39nGGe0Irqx2axhxbg",
-  "notes": "Format pesan WhatsApp dirapikan jadi laporan mudah dibaca (judul tebal, data per baris) + rincian biaya harga jual di laporan persetujuan & unit selesai + estimasi selesai pilihan ketuk + garansi/alamat/Maps hanya tampil bila ada + status otomatis Dikerjakan saat sparepart terpasang + daftar Perlu Ditindaklanjuti di Beranda + tombol kirim foto kondisi unit. Template yang sudah diubah sendiri tidak ditimpa.",
+  "version": "1.0.6",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.6.html",
+  "sha256": "58bc80e711729a4518f68b28c16ac4a2e251253221fa352816585786140912c9",
+  "signature": "66j67pRzIr7U2kZybxZ1UfmSbZwd9bvOE2nGo4P8D6ibOm8-5ikHeQhhZqLToGPH_Q4z8wvw1AyJzYsYCuZM8A",
+  "notes": "Kolom Biaya jasa pindah ke Laporan Pemeriksaan: saat unit masuk cukup estimasi total awal + DP, biaya jasa diisi setelah unit dicek menyatu dengan rincian biaya — total, biaya dimintakan persetujuan, dan pratinjau WA langsung terhitung. Biaya jasa juga bisa diubah dari Rincian Biaya & Pembayaran. Data dan angka lama tidak berubah.",
   "minNativeVersion": "1.0.3"
 }
