@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.14.html",
-  "sha256": "c6e8be4718e5376f3354f07e90d02c7b33c27af168a4f622579d95020406b5d8",
-  "signature": "3GynSXJxNjIILDTRkDHzPJLswQvfWjn_CZ5CpSd3FXANxPukWFWfABkBlTSekbWTpLgcmj9thksKI54CWjZuNA",
-  "notes": "Semua isian popup tersimpan otomatis: pilih status langsung tersimpan, laporan/QC/jasa/garansi/pengambil autosave, indikator tersimpan di header, menutup popup aman.",
+  "version": "1.0.15",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.15.html",
+  "sha256": "3c33de3870ceda28f68d4ebf59060a0c2c041108c1a234b89b90250d63699ea8",
+  "signature": "_pENJiN19-7wtsZv2-VbzfNIIc34LlKJ4BBp_QWuKVBDp2h0HjvQdrXkmmwd5Y0kHOS2DO8jAToGvq9z62wzjw",
+  "notes": "Audit sinkron total: satu total modal+jasa di popup/WA/nota/board/laporan, DP indent, piutang gagal/garansi, Cancel/gagal aman, autosave tidak menimpa, import rusak tidak menghapus data, garansi jelas di nota/WA.",
   "minNativeVersion": "1.0.3"
 }
