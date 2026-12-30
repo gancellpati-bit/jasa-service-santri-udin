@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.9.html",
-  "sha256": "871c68739fa94e09713a7643a571b2a3da4c7d02b5eb9179bc2e14b586b7f8e2",
-  "signature": "bZOHxOEiuVWj6AeBgn7iJfTkaB3OACn6l3I2G8P6pCtblp6VIcGnblx15fZstoS58lIhDjRaqzY7IoPnhg-RKw",
-  "notes": "Kalimat motto di WA laporan + alur Tandai Gagal Diperbaiki (jasa Rp0, nota/WA keterangan gagal, DP kembali) + garansi diputuskan saat pengambilan (nota fisik tanpa nomor WA, nota WA bernomor) + papan ringkas semua kolom muat layar + mode Daftar berkelompok tahap.",
+  "version": "1.0.10",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.10.html",
+  "sha256": "44a309463e9774e67cc9deb44c1d0986eddcdb2ecb0ade33a833981988de6298",
+  "signature": "tfCXqJiwv4RH_kZnYsWgZf6Qtp07fk7XKhU9cPV5xXla9csXaDpiuzLJKtqzS3YfOKK932O4TKlO782kW-PnQA",
+  "notes": "Status Batal diganti Cancel, belum diambil & Cancel, sudah diambil; unit cancel tidak ada sisa tagihan; judul kolom Menunggu persetujuan tidak terpotong.",
   "minNativeVersion": "1.0.3"
 }
