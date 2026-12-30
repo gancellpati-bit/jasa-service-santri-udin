@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.7.html",
-  "sha256": "9c8bc5bf5682224ed60a74b06b0fed5f649320fe3b7aa938f424cf5f0b71c37e",
-  "signature": "eV5XRXewmX7xM6OkME_99J8kaLTQDy1wWMhYf3_XRX4Hm2HFUkH7IZyHJ0LOXnLQYu89hQxLKK3FLejr1cTQoA",
-  "notes": "Tarif jasa paten per kasus (Atur → Daftar Tarif Jasa, ketuk kasus di Laporan Pemeriksaan; total = modal sparepart + jasa paten, nota/WA satu baris gabungan) + pengingat backup mingguan + pembayaran QRIS/transfer di nota dan WhatsApp.",
+  "version": "1.0.8",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.8.html",
+  "sha256": "0d89803be95e7fcbdeabf50a3d34afa492814291c53ca3d381e39b598b4334a5",
+  "signature": "qXel491JPYo2ioswHdhFhcT2qlvoXSLdPToHUoQ8t3s-PKXmodavbYZeRsOcdbJL0-kesYL93lmw1x151pw80Q",
+  "notes": "Papan kolom status (Dikerjakan satu tahap: badge Sparepart ready stok / Order sparepart) + popup per tahap + garansi jelas ruang lingkupnya (tarif kasus bisa sekalian isi garansi) + nota bawaan Nota Pembayaran.",
   "minNativeVersion": "1.0.3"
 }
