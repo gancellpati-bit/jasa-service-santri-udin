@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.13.html",
-  "sha256": "ac8e15b5069bfa5df84158b8e68ad705912ae3f49335ebd47ffb6cabd4486ab2",
-  "signature": "1PWbHbTmwJHmuh0DcklvK3UCmhwtW3b8PRfj-TKMYFNWSdd1SHSRkl6TRyKLCgQuyQrVVDv70p8iv8BplBuwig",
-  "notes": "Selama indent menunggu tidak ada tombol/label Lunas dari total tercatat: sisa tampil perkiraan termasuk indent, pelunasan setelah sparepart datang & terpasang. Bahasa warna tahap: hijau=sudah, biru=tahap sekarang, abu=belum, merah=Cancel, ungu=Garansi pada bagian popup dan kolom papan.",
+  "version": "1.0.14",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.14.html",
+  "sha256": "c6e8be4718e5376f3354f07e90d02c7b33c27af168a4f622579d95020406b5d8",
+  "signature": "3GynSXJxNjIILDTRkDHzPJLswQvfWjn_CZ5CpSd3FXANxPukWFWfABkBlTSekbWTpLgcmj9thksKI54CWjZuNA",
+  "notes": "Semua isian popup tersimpan otomatis: pilih status langsung tersimpan, laporan/QC/jasa/garansi/pengambil autosave, indikator tersimpan di header, menutup popup aman.",
   "minNativeVersion": "1.0.3"
 }
