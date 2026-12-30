@@ -1,0 +1,8 @@
+{
+  "version": "1.0.3",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.3.html",
+  "sha256": "14441555ac74e9eafa32333b314419ff0796c22c09c1e2efad6ad04cae21bc29",
+  "signature": "XdzQvVlSw5h4s0t5I_qv1NQU_hPNguuMS7u16cxV2uk9RNqqALHoxnuXPdWMmN6rIKrwY8iE5_mkonXwsxvVHQ",
+  "notes": "Pembaruan satu ketuk aktif: versi berikutnya bisa dipasang dari dalam aplikasi tanpa instal ulang.",
+  "minNativeVersion": "1.0.3"
+}
