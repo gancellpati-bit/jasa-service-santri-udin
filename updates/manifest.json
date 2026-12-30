@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.12.html",
-  "sha256": "c6e769ed75c32e2abb58ef27299134b2df2d9b61e746f0a5f354f726c0afd012",
-  "signature": "XkHAWDWHEn5FmBeTTJX7LTn0awrhWaYxNOOi2-KQ3WVuPjPEpu_rK1vpoQBfQT-2Ki76-qpkWfPJynHo_fbzjA",
-  "notes": "Mode sederhana: satu total sementara modal sparepart + indent + jasa paten di Laporan, WA, dan Rincian Biaya; chip kasus bisa dipilih lebih dari satu dan jasanya menjumlah; estimasi awal dan nominal manual masuk lipatan Lainnya.",
+  "version": "1.0.13",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.13.html",
+  "sha256": "ac8e15b5069bfa5df84158b8e68ad705912ae3f49335ebd47ffb6cabd4486ab2",
+  "signature": "1PWbHbTmwJHmuh0DcklvK3UCmhwtW3b8PRfj-TKMYFNWSdd1SHSRkl6TRyKLCgQuyQrVVDv70p8iv8BplBuwig",
+  "notes": "Selama indent menunggu tidak ada tombol/label Lunas dari total tercatat: sisa tampil perkiraan termasuk indent, pelunasan setelah sparepart datang & terpasang. Bahasa warna tahap: hijau=sudah, biru=tahap sekarang, abu=belum, merah=Cancel, ungu=Garansi pada bagian popup dan kolom papan.",
   "minNativeVersion": "1.0.3"
 }
