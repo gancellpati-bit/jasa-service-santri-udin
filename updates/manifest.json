@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.15.html",
-  "sha256": "3c33de3870ceda28f68d4ebf59060a0c2c041108c1a234b89b90250d63699ea8",
-  "signature": "_pENJiN19-7wtsZv2-VbzfNIIc34LlKJ4BBp_QWuKVBDp2h0HjvQdrXkmmwd5Y0kHOS2DO8jAToGvq9z62wzjw",
-  "notes": "Audit sinkron total: satu total modal+jasa di popup/WA/nota/board/laporan, DP indent, piutang gagal/garansi, Cancel/gagal aman, autosave tidak menimpa, import rusak tidak menghapus data, garansi jelas di nota/WA.",
+  "version": "1.0.16",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.16.html",
+  "sha256": "ef2956f5942e36b412af62c7573d7f1e37ee85f9cd8a3a38acb687fe5cd6f7cb",
+  "signature": "2QRsD6riaFahK6dr2wwSbLXqDULQsseWNo1ppY5-qkeMld6YBNzUE7KOxsF0KQlFgvShnFGrui5zDXRFaBtUxw",
+  "notes": "Kelebihan bayar jelas + catat pengembalian; autosave keterangan tidak hilang saat popup ditutup",
   "minNativeVersion": "1.0.3"
 }
