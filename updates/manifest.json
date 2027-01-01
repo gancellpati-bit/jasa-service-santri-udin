@@ -1,8 +1,10 @@
 {
-  "version": "1.0.18",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.18.html",
-  "sha256": "279ccbe2f9863394ba610033bac2b34dfcfe413ac66b0123ebdd3300f6b66285",
-  "signature": "0F27Gmy8A5T4BPT8YWoD9kYVF1koEkt62HKgHS1Rr-1w67YEkujGJ0ag-zYETb0He4Q1QkJ2qI5tekOAeQI2cg",
-  "notes": "Paket ringkas WA: template langsung ke panel WhatsApp desktop, foto/QRIS/nota tersalin tinggal Ctrl+V, tombol WA tidak dobel; HP tetap seperti biasa",
-  "minNativeVersion": "1.0.3"
+  "version": "1.0.19",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.19.html",
+  "sha256": "42de5ecfb48ac767ddab0b97794465bb35fe6906c2c8da24c8238d0d24c64474",
+  "signature": "xlfzzA-_0jMF6Yh9Lj-X-Kisp68Xgw9N7YkF1Lv0A5uW_xeO-uhNhESPGLxFrGxMKBpcaH0R9fnwMylKs6AmHA",
+  "notes": "Panel WhatsApp nempel di sisi kanan (Sempit/Sedang/Lebar, diingat), lencana pesan belum dibaca; perlu install pembaruan aplikasi sekali dari dalam aplikasi",
+  "minNativeVersion": "1.0.19",
+  "apkUrl": "https://github.com/gancellpati-bit/jasa-service-santri-udin/releases/download/v1.0.19/JasaServiceSantriUdin-1.0.19.apk",
+  "exeUrl": "https://github.com/gancellpati-bit/jasa-service-santri-udin/releases/download/v1.0.19/JasaServiceSantriUdin-Setup-1.0.19.exe"
 }
