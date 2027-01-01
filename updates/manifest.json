@@ -1,10 +1,10 @@
 {
-  "version": "1.0.19",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.19.html",
-  "sha256": "42de5ecfb48ac767ddab0b97794465bb35fe6906c2c8da24c8238d0d24c64474",
-  "signature": "xlfzzA-_0jMF6Yh9Lj-X-Kisp68Xgw9N7YkF1Lv0A5uW_xeO-uhNhESPGLxFrGxMKBpcaH0R9fnwMylKs6AmHA",
-  "notes": "Panel WhatsApp nempel di sisi kanan (Sempit/Sedang/Lebar, diingat), lencana pesan belum dibaca; perlu install pembaruan aplikasi sekali dari dalam aplikasi",
-  "minNativeVersion": "1.0.19",
-  "apkUrl": "https://github.com/gancellpati-bit/jasa-service-santri-udin/releases/download/v1.0.19/JasaServiceSantriUdin-1.0.19.apk",
-  "exeUrl": "https://github.com/gancellpati-bit/jasa-service-santri-udin/releases/download/v1.0.19/JasaServiceSantriUdin-Setup-1.0.19.exe"
+  "version": "1.0.20",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.20.html",
+  "sha256": "0c4049d5ac0bd0d2635be2be9ea59fb760390f71463dd258a0784b66c0bd7a7b",
+  "signature": "w8QwQHckdfxNeaWcTv2zg2Gy-GqprCRXPmi2R91QzQ4wvXmpwgtPwLut0rVSu9iN1bGuci494CqkwjFeAKeHGg",
+  "notes": "Panel WhatsApp lebih kecil: preset Mini/Sempit/Sedang/Lebar dengan zoom halaman supaya tidak terpotong; perlu install pembaruan aplikasi sekali dari dalam aplikasi",
+  "minNativeVersion": "1.0.20",
+  "apkUrl": "https://github.com/gancellpati-bit/jasa-service-santri-udin/releases/download/v1.0.20/JasaServiceSantriUdin-1.0.20.apk",
+  "exeUrl": "https://github.com/gancellpati-bit/jasa-service-santri-udin/releases/download/v1.0.20/JasaServiceSantriUdin-Setup-1.0.20.exe"
 }
