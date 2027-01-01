@@ -1,8 +1,8 @@
 {
-  "version": "1.0.16",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.16.html",
-  "sha256": "ef2956f5942e36b412af62c7573d7f1e37ee85f9cd8a3a38acb687fe5cd6f7cb",
-  "signature": "2QRsD6riaFahK6dr2wwSbLXqDULQsseWNo1ppY5-qkeMld6YBNzUE7KOxsF0KQlFgvShnFGrui5zDXRFaBtUxw",
-  "notes": "Kelebihan bayar jelas + catat pengembalian; autosave keterangan tidak hilang saat popup ditutup",
+  "version": "1.0.17",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.17.html",
+  "sha256": "736cb0f984c6486012e6d6fc9a1cb107ac9f1814ba9b8fd76d26124781490579",
+  "signature": "1DYtF2RokCeXY932JgAToy4QvSbBFbXlfKONLyT4HN1hi1FRIzYFqADa10Lz168_sdiKPLJb_ZDmfuVEp56PEw",
+  "notes": "WhatsApp di dalam aplikasi desktop (panel WhatsApp Web, scan QR sekali, tanpa browser); HP tetap seperti biasa",
   "minNativeVersion": "1.0.3"
 }
