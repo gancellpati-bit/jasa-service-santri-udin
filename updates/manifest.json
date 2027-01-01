@@ -1,8 +1,8 @@
 {
-  "version": "1.0.17",
-  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.17.html",
-  "sha256": "736cb0f984c6486012e6d6fc9a1cb107ac9f1814ba9b8fd76d26124781490579",
-  "signature": "1DYtF2RokCeXY932JgAToy4QvSbBFbXlfKONLyT4HN1hi1FRIzYFqADa10Lz168_sdiKPLJb_ZDmfuVEp56PEw",
-  "notes": "WhatsApp di dalam aplikasi desktop (panel WhatsApp Web, scan QR sekali, tanpa browser); HP tetap seperti biasa",
+  "version": "1.0.18",
+  "bundleUrl": "https://raw.githubusercontent.com/gancellpati-bit/jasa-service-santri-udin/main/updates/bundle-1.0.18.html",
+  "sha256": "279ccbe2f9863394ba610033bac2b34dfcfe413ac66b0123ebdd3300f6b66285",
+  "signature": "0F27Gmy8A5T4BPT8YWoD9kYVF1koEkt62HKgHS1Rr-1w67YEkujGJ0ag-zYETb0He4Q1QkJ2qI5tekOAeQI2cg",
+  "notes": "Paket ringkas WA: template langsung ke panel WhatsApp desktop, foto/QRIS/nota tersalin tinggal Ctrl+V, tombol WA tidak dobel; HP tetap seperti biasa",
   "minNativeVersion": "1.0.3"
 }
